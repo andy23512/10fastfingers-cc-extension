@@ -2171,10 +2171,10 @@ caniuse-lite@^1.0.30001826:
   resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001828.tgz#cf8d703ed2e29b917ddf2bcdb64483c604339709"
   integrity sha512-7MWeT+3DlrpuDybTWHl4Zb1Z80Z1fLLnOXuBjDXebzDVcqnEWUlV8JcbASg8B8BhcW8QT2UiR1KAtzYFIZHZYA==
 
-cc-extension-core@0.0.7:
-  version "0.0.7"
-  resolved "https://registry.yarnpkg.com/cc-extension-core/-/cc-extension-core-0.0.7.tgz#fd74fd71ea2e20034bd39c06310471b28ff16e6b"
-  integrity sha512-I7p60SHWr6c1dj8EnxhcTIx0+8zn2Kn9dlTBk4hbWxPC3yUdlZJq49MofEKGRqaeIZVpOurijoxHqZtDjlYzBg==
+cc-extension-core@0.0.8:
+  version "0.0.8"
+  resolved "https://registry.yarnpkg.com/cc-extension-core/-/cc-extension-core-0.0.8.tgz#ffd2c66d638fde0ba187cfddb08185bc5d1b281b"
+  integrity sha512-mtjr5o5ncnBbYAc7q3gg9uOg1JqsGTVYs6tNC+5SOpcwI8jjUhsYxFAuGt19DmsijPsoyIDl8hkUmSyXyw4HAw==
   dependencies:
     tslib "^2.3.0"
 
