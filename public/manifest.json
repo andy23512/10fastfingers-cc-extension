@@ -1,9 +1,10 @@
 {
   "manifest_version": 3,
 
-  "name": "10FastFingers CC Extension",
-  "short_name": "10FF CC Ext",
-  "description": "An unofficial browser extension for showing layout of CharaChorder input devices on 10FastFingers",
+  "default_locale": "en",
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
+  "description": "__MSG_extDescription__",
   "version": "1.1",
   "browser_specific_settings": {
     "gecko": {
@@ -15,7 +16,7 @@
   },
 
   "action": {
-    "default_title": "Open Options"
+    "default_title": "__MSG_actionTitle__"
   },
 
   "options_ui": {
